@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srek Juice</title>
+  <link rel="shortcut icon" href="images/S-J logo.png" type="image/x-icon" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="/public/style.css" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="/images/S-J logo.png" alt="Shrek Juices Logo" width="60" height="60" class="me-2 rounded-circle" />
+        <span class="brand-text">Shrek Juices</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about-us.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="product&menu.html">Products & Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="catering.html">Catering</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="franchise.html">Franchising</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="store-locations.html">Store Location</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link"
+              style="background-color: rgba(78, 205, 196, 0.2);color: var(--primary-color) !important;"
+              href="feedback.html">Feedback</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <button id="themeToggle" class="nav-link">
+              <i class="fas fa-moon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Feedback & Testimonials Section -->
+  <section id="feedback" class="py-5 feedback-bg">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold">We Value Your Feedback</h2>
+        <p class="mt-2">
+          Help us serve you better by sharing your experience
+        </p>
+      </div>
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-8">
+          <div class="card border-0 shadow-sm rounded-3 p-4">
+            <h5 class="mb-3">Share Your Experience</h5>
+            <p class="mb-4">
+              Your feedback helps us improve our service and products
+            </p>
+            <form id="feedbackForm">
+              <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="name" placeholder="Your name" required
+                    pattern="[a-zA-Z\s]+" title="Name must contain only letters and spaces"
+                    oninput="this.value = this.value.replace(/[^a-zA-Z\s]/g, '')" />
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" placeholder="your@email.com" required
+                    oninput="this.value = this.value.toLowerCase()" />
+                </div>
+              </div>
+              <div class="mb-4">
+                <label class="form-label">Overall Rating</label>
+                <div class="rating-stars d-flex">
+                  <input type="radio" name="rating" id="star1" value="1" class="d-none" />
+                  <label for="star1" class="star"><i class="far fa-star"></i></label>
+                  <input type="radio" name="rating" id="star2" value="2" class="d-none" />
+                  <label for="star2" class="star"><i class="far fa-star"></i></label>
+                  <input type="radio" name="rating" id="star3" value="3" class="d-none" />
+                  <label for="star3" class="star"><i class="far fa-star"></i></label>
+                  <input type="radio" name="rating" id="star4" value="4" class="d-none" />
+                  <label for="star4" class="star"><i class="far fa-star"></i></label>
+                  <input type="radio" name="rating" id="star5" value="5" class="d-none" />
+                  <label for="star5" class="star"><i class="far fa-star"></i></label>
+                </div>
+              </div>
+              <div class="mb-4">
+                <label class="form-label">Type of Visit</label>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="radio" name="visitType" id="catering" value="Dine-in" checked />
+                  <label class="form-check-label" for="dineIn">Dine-in</label>
+                </div>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="radio" name="visitType" id="catering" value="Takeout" />
+                  <label class="form-check-label" for="takeout">Takeout</label>
+                </div>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="radio" name="visitType" id="catering" value="Delivery" />
+                  <label class="form-check-label" for="delivery">Delivery</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="visitType" id="catering" value="Catering Event" />
+                  <label class="form-check-label" for="catering">Catering Event</label>
+                </div>
+              </div>
+              <div class="mb-4">
+                <label for="storeLocation" class="form-label">Store Location</label>
+                <input type="text" class="form-control" id="storeLocation" placeholder="Which store did you visit?"
+                  required pattern="[a-zA-Z\s\,\.\-]+"
+                  title="Location can only contain letters, spaces, commas, periods, and hyphens"
+                  oninput="this.value = this.value.replace(/[^a-zA-Z\s\,\.\-]/g, '')" />
+              </div>
+              <div class="mb-4">
+                <label for="comments" class="form-label">Comments</label>
+                <textarea class="form-control" id="comments" rows="5" placeholder="Tell us about your experience..."
+                  required></textarea>
+              </div>
+              <div class="mb-4">
+                <label for="suggestions" class="form-label">Suggestions for Improvement</label>
+                <textarea class="form-control" id="suggestions" rows="3"
+                  placeholder="How can we serve you better?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-100 py-2">
+                Submit Feedback
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold">What Our Customers Say</h2>
+        <p class="mt-2">Real reviews from real juice lovers</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm rounded-3 p-4 h-100">
+            <div class="d-flex align-items-center mb-3">
+              <div
+                class="bg-primary bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center me-3"
+                style="width: 50px; height: 50px">
+                <i class="text-primary">M</i>
+              </div>
+              <h5 class="mb-0">Mujtaba</h5>
+            </div>
+            <p class="mb-2">
+              "The Orange Blast is pure sunshine in a glass! I’m hooked."
+            </p>
+            <div class="text-primary">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm rounded-3 p-4 h-100">
+            <div class="d-flex align-items-center mb-3">
+              <div
+                class="bg-primary bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center me-3"
+                style="width: 50px; height: 50px">
+                <i class="text-primary">B</i>
+              </div>
+              <h5 class="mb-0">Bashir</h5>
+            </div>
+            <p class="mb-2">
+              "The Protein Punch got me through my workouts. Tastes amazing!"
+            </p>
+            <div class="text-primary">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm rounded-3 p-4 h-100">
+            <div class="d-flex align-items-center mb-3">
+              <div
+                class="bg-primary bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center me-3"
+                style="width: 50px; height: 50px">
+                <i class="text-primary">Z</i>
+              </div>
+              <h5 class="mb-0">Zahoor Ahmed</h5>
+            </div>
+            <p class="mb-2">
+              "Ordered catering for my wedding—everyone raved about the
+              mocktails!"
+            </p>
+            <div class="text-primary">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="feedbackPopup" class="popup-modal">
+      <div class="popup-content">
+        <span class="close-btn">&times;</span>
+        <div class="text-center">
+          <i class="fas fa-check-circle text-success fs-1 mb-3"></i>
+          <h4>Thank You!</h4>
+          <p>
+            Thanks for your feedback and suggestions.<br />We will enhance our
+            services through your thoughts.
+          </p>
+          <button id="popupCloseBtn" class="btn btn-primary mt-3">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="orderPopup" class="popup-modal">
+      <div class="popup-content">
+        <span class="close-btn order-close">&times;</span>
+        <div class="text-center">
+          <i class="fas fa-check-circle text-success fs-1 mb-3"></i>
+          <h4>Order Confirmed!</h4>
+          <p>
+            Your order is placed.<br />We’ll prepare it fresh just for you!
+          </p>
+          <button class="btn btn-primary mt-3 order-close">Close</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- pop-up -->
+  <div id="feedbackPopup" class="popup-modal" style="display: none;">
+    <div class="popup-content">
+      <span class="close-btn">&times;</span>
+      <div class="text-center">
+        <i class="fas fa-check-circle text-success fs-1 mb-3"></i>
+        <h4>Thank You!</h4>
+        <p>"Thanks for your feedback and suggestions.<br />We will enhance our services through your thoughts."</p>
+        <button id="popupCloseBtn" class="btn btn-primary mt-3">Close</button>
+      </div>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer class="border-top pt-5 pb-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 mb-4 mb-md-0">
+          <h5 class="text-primary">Shrek Juices</h5>
+          <p class="mt-3">
+            Fresh, healthy, and delicious juices made with love and the finest
+            ingredients.
+          </p>
+        </div>
+        <div class="col-md-3 mb-4 mb-md-0">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled mt-3">
+            <li>
+              <a href="product&menu.html" class="text-decoration-none text-dark">Menu</a>
+            </li>
+            <li>
+              <a href="store-locations.html" class="text-decoration-none text-dark">Store Location</a>
+            </li>
+            <li>
+              <a href="franchise.html" class="text-decoration-none text-dark">Franchising</a>
+            </li>
+            <li>
+              <a href="catering.html" class="text-decoration-none text-dark">Catering</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4 mb-md-0">
+          <h6>Contact Us</h6>
+          <ul class="list-unstyled mt-3">
+            <li class="mb-2">
+              <i class="fas fa-phone text-primary me-2"></i>
+              <a href="tel:+923000000000" class="text-decoration-none text-dark">+92 300 0000000</a>
+            </li>
+            <li class="mb-2">
+              <i class="fas fa-envelope text-primary me-2"></i>
+              <a href="https://workspace.google.com/intl/en-US/gmail"
+                class="text-decoration-none text-dark">info@shrekjuices.com</a>
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt text-primary me-2"></i>
+              <a href="store-locations.html" class="text-dark text-decoration-none">Shrek Juices, 13 Fresh Street, New
+                York City, NY 13</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h6>Follow Us</h6>
+          <div class="mt-3 d-flex gap-3">
+            <a href="https://www.facebook.com/index.php/" class="text-dark"><i class="fab fa-facebook-f fa-lg"></i></a>
+            <a href="https://www.instagram.com/" class="text-dark"><i class="fab fa-instagram fa-lg"></i></a>
+            <a href="https://twitter.com/" class="text-dark"><i class="fab fa-twitter fa-lg"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/public/script.js"></script>
+  <script>
+  document.getElementById('feedbackForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const storeLocation = document.getElementById('storeLocation').value.trim();
+    const rating = document.querySelector('input[name="rating"]:checked');
+    // Name validation
+    if (!/^[a-zA-Z\s]+$/.test(name)) {
+      alert('Name must contain only letters and spaces.');
+      return;
+    }
+    // Email validation
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      alert('Please enter a valid email address.');
+      return;
+    }
+    // Store location validation (letters, spaces, commas, periods, hyphens)
+    if (!/^[a-zA-Z\s\,\.\-]+$/.test(storeLocation)) {
+      alert('Store location can only contain letters, spaces, commas, periods, and hyphens.');
+      return;
+    }
+    // Rating must be selected
+    if (!rating) {
+      alert('Please select a rating.');
+      return;
+    }
+    // If all valid → show success popup
+    const popup = document.getElementById('feedbackPopup');
+    popup.style.display = 'flex'; // or 'block' if using inline style
+    this.reset();
+    // Re-deselect stars (since reset won't clear radio buttons visually)
+    document.querySelectorAll('input[name="rating"]').forEach(r => r.checked = false);
+    document.querySelectorAll('.star i').forEach(el => el.className = 'far fa-star');
+  });
+  // Close popup
+  document.querySelectorAll('.close-btn, #popupCloseBtn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.getElementById('feedbackPopup').style.display = 'none';
+    });
+  });
+</script>
+</body>
+
+</html>

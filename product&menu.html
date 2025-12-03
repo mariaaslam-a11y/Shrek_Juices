@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srek Juice</title>
+  <link rel="shortcut icon" href="images/S-J logo.png" type="image/x-icon" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="/public/style.css" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="/images/S-J logo.png" alt="Shrek Juices Logo" width="60" height="60" class="me-2 rounded-circle" />
+        <span class="brand-text">Shrek Juices</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about-us.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link"
+              style="background-color: rgba(78, 205, 196, 0.2);color: var(--primary-color) !important;"
+              href="product&menu.html">Products & Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="catering.html">Catering</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="franchise.html">Franchising</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="store-locations.html">Store Location</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="feedback.html">Feedback</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <button id="themeToggle" class="nav-link">
+              <i class="fas fa-moon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Products & Menu Section -->
+  <section id="products" class="py-5 products-bg">
+    <div class="container">
+      <!-- Header -->
+      <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold">Our Menu</h2>
+        <p class="mt-2">Explore our delicious and healthy selection</p>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="d-flex flex-wrap justify-content-center mb-4">
+        <div class="btn-group btn-group-sm" role="group" id="menuTabs">
+          <button type="button" class="btn btn-outline-secondary active" data-category="fruit-juices">
+            <i class="fas fa-apple-alt me-1"></i> Fruit Juices
+          </button>
+          <button type="button" class="btn btn-outline-secondary" data-category="vegetable-juices">
+            <i class="fas fa-carrot me-1"></i> Vegetable Juices
+          </button>
+          <button type="button" class="btn btn-outline-secondary" data-category="smoothies">
+            <i class="fas fa-glass-martini me-1"></i> Smoothies
+          </button>
+          <button type="button" class="btn btn-outline-secondary" data-category="protein-shakes">
+            <i class="fas fa-protein me-1"></i> Protein Shakes
+          </button>
+          <button type="button" class="btn btn-outline-secondary" data-category="winter-menu">
+            <i class="fas fa-snowflake me-1"></i> Winter Menu
+          </button>
+          <button type="button" class="btn btn-outline-secondary" data-category="chocolate-juices">
+            <i class="fas fa-candy-cane me-1"></i> Chocolate Juices
+          </button>
+          <button type="button" class="btn btn-outline-secondary" data-category="mock-tails">
+            <i class="fas fa-cocktail me-1"></i> Mock Tails
+          </button>
+        </div>
+      </div>
+
+      <!-- Fruit Juices -->
+      <div class="menu-category active" data-category="fruit-juices">
+        <div class="text-center mb-4">
+          <h3 class="fw-bold">Fruit Juices</h3>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4 animate-on-scroll">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcT4NG6J_pNkbFqrvrGBR-TvoFpxVlaQI-5DtwtYERR3jidDILFC7WkIsIIAJp977EnF0T_iDcah_xvdS6pJW4-pA_8WbZ5qCIAwQqWSelsQoc_A340"
+                class="card-img-top" alt="Orange Blast" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Orange Blast</h5>
+                  <span class="text-primary fw-bold">$4.99</span>
+                </div>
+                <p class="mb-3">Fresh orange juice packed with vitamin C</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 animate-on-scroll">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRoUnRITRbivfooBvP1ePVbGrTh8_mst7QPnG3bCcmh0oZ9vhJqYciI3iHJJx6LzjgGT4fe-ZglMyxoz-02MC5-JaNE6W9NGW88gEQ2kKvLTNBR-1s"
+                class="card-img-top" alt="Apple Delight" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Apple Delight</h5>
+                  <span class="text-primary fw-bold">$4.49</span>
+                </div>
+                <p class="mb-3">Crisp apple juice with a hint of cinnamon</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 animate-on-scroll">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTI0tpXYSp5gIUeTnZhl4x0tETO3tkGDHJBhgJzIiu2YlZQwdogWswi_ttswEBsrJrFLY91sJbb7WKYNMN4ykwpC6vL4AGEAtoseY02B33H4CEtHGM"
+                class="card-img-top" alt="Watermelon Fresh" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Watermelon Fresh</h5>
+                  <span class="text-primary fw-bold">$5.49</span>
+                </div>
+                <p class="mb-3">Refreshing watermelon juice for hot days</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 animate-on-scroll">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRBlj2bqLSgLi2UPo3YzqtRPVjSpugX9hXFR-aoumjM3-5qQK9R1c9enVJ7_DWECg6QkCw_RfogesUkBAIZCq704YJB9ZAI8eI34Q_bSSec_M21tYQ"
+                class="card-img-top" alt="Berry Burst" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Berry Burst</h5>
+                  <span class="text-primary fw-bold">$5.99</span>
+                </div>
+                <p class="mb-3">
+                  A tangy blend of strawberries, blueberries, and raspberries
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 animate-on-scroll">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSR1Dy3TqWzMBdYNsW5x-0U092lHzK8vgjy0Y0PHdYfhIYU1zefr0cqTI_aFQbq1jOcYvJaj0352H32Ua1zYf18r-eSbnBvi9FMFO180M1P0ZWL7_U"
+                class="card-img-top" alt="Tropical Punch" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Tropical Punch</h5>
+                  <span class="text-primary fw-bold">$5.29</span>
+                </div>
+                <p class="mb-3">
+                  Pineapple, mango, and passionfruit in perfect harmony
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 animate-on-scroll">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSIJMcPr6JwdzGlQRrNjpAFo9hR5RvrekT-VgtoPxHG0xXaSa8kCgof2IN0Qbq2z69q8-JmBAOUD814wW3BN_gISf0ElcGc0m6T5hWJ5G5vipnnP0A"
+                class="card-img-top" alt="Green Zing" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Green Zing</h5>
+                  <span class="text-primary fw-bold">$4.79</span>
+                </div>
+                <p class="mb-3">
+                  Apple, cucumber, lemon, and mint for a refreshing kick
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Vegetable Juices -->
+      <div class="menu-category d-none" data-category="vegetable-juices">
+        <div class="text-center mb-4">
+          <h3 class="fw-bold">Vegetable Juices</h3>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRrPLfXD88eEZ7cjrWlqM95--sXCdTKiZCEnHDLyEyb3IZ1G-JTdue34Ma4Ez9ca7ENZ0PppZzJLlSxGHX5KteK1LeF57Ebdcr8aXAwXS7gcjUOggo"
+                class="card-img-top" alt="Green Detox" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Green Detox</h5>
+                  <span class="text-primary fw-bold">$5.29</span>
+                </div>
+                <p class="mb-3">Kale, celery, cucumber, and lemon</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcT0KPl4F_hlnWLV1lv79dhXYkX6bJQsN6BVYbGYuyTwVDPWJSnVDb0GJDhOKcvCqwv7_HJVRChJnj0x2kDIc-HhPhs-EPnOViQS49t5yAxJhCUjkM8"
+                class="card-img-top" alt="Beet Boost" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Beet Boost</h5>
+                  <span class="text-primary fw-bold">$4.99</span>
+                </div>
+                <p class="mb-3">Beetroot, carrot, and ginger for energy</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcT5PdFobXGvCwNmW315gKlD0TyNexnIHIZeU3H8DyxLl9jT0OJ2JS7_Ha2Cq8incJYHipyMo-8P7h19KywJqugbLxp60WtmkuM998urZU2I_tHs2GU"
+                class="card-img-top" alt="Tomato Twist" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Tomato Twist</h5>
+                  <span class="text-primary fw-bold">$4.79</span>
+                </div>
+                <p class="mb-3">Fresh tomato with basil and black pepper</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTgowfBVT6cMm09mvXEKLtL0zpmfDoyN-tB1hoacspa1XLU_ynuMIotQVez7FTnMySnz2ypkMC0wpNgn36gU0KEEUQoPdhZ5zRujpvCgU31YRPtTN8"
+                class="card-img-top" alt="Carrot Kick" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Carrot Kick</h5>
+                  <span class="text-primary fw-bold">$4.59</span>
+                </div>
+                <p class="mb-3">
+                  Sweet carrots blended with ginger and orange
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSwd3U3_PS6XOfurl0KwvSz9_zYKOnwbsiJuEe9xn5LAZnZIFlWgUo3x8mPJrfseKMV2Fth3IrtsLaYhYPJXlmxj0sb-c6LAQHG4alJsP296gAKKW4"
+                class="card-img-top" alt="Spinach Splash" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Spinach Splash</h5>
+                  <span class="text-primary fw-bold">$5.49</span>
+                </div>
+                <p class="mb-3">
+                  Spinach, pineapple, banana, and lime for freshness
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSDmr1jF-vP3OoYRiZjfWxlaC5VDK4B9rYyutWAdLOD2NWDHRvQdvZ6JROFoxsqxyIRTA6y1el3yfpAWGdwo5szqeHCW7yd8DTrtMUB-BC--QYn5vg"
+                class="card-img-top" alt="Celery Cleanse" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Celery Cleanse</h5>
+                  <span class="text-primary fw-bold">$4.99</span>
+                </div>
+                <p class="mb-3">
+                  Pure celery with a splash of lemon and cayenne
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Smoothies -->
+      <div class="menu-category d-none" data-category="smoothies">
+        <div class="text-center mb-4">
+          <h3 class="fw-bold">Smoothies</h3>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQiIvYGDZf-qx5mbUUkwOcsT1RY5nRgZ5PpqgOw0QCsjIpfDkdK5BENR1YmyNSeRUjwvx1geXG0LyYn6cPLmLiKUPoQbyjjuoIPYkAoUW46xmO-JWI"
+                class="card-img-top" alt="Strawberry Banana" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Strawberry Banana</h5>
+                  <span class="text-primary fw-bold">$5.49</span>
+                </div>
+                <p class="mb-3">Classic combo with creamy yogurt base</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcT1Janq0pa35PBLM-A8yiyupHiw377LxP2gwYuXS6Evie7iULL1iqQx7qlYEVC2g12EzRnPmot7uN-mpIGVT14fX_JC7HiIb0FPSbrCe43CryaITT8"
+                class="card-img-top" alt="Blueberry Acai" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Blueberry Acai</h5>
+                  <span class="text-primary fw-bold">$6.29</span>
+                </div>
+                <p class="mb-3">Antioxidant-rich with granola topping</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcR3Om1E_T5V4rHiqffGrUUPtiL0cOFMPrmUbQH1HYnldsol87Q-l7mpE_E-yjVC_wR60xap89a7cfxwjDjx-i9-UN7EeCUxZ747SDTECWrJ9_3PKa4"
+                class="card-img-top" alt="Tropical Mango" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Tropical Mango</h5>
+                  <span class="text-primary fw-bold">$5.79</span>
+                </div>
+                <p class="mb-3">Mango, pineapple, and coconut milk</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTSFrCPlklu1Q6hMwClVNy0h3jJaLGWU2SrD2Num_S1f1d_OoKpiBBplsZkwafLcejniUA6gtZRkQ0Nq_0KSkqWeOe2TUVKmMaakZ27gYGOf_PWKC4"
+                class="card-img-top" alt="Green Power" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Green Power</h5>
+                  <span class="text-primary fw-bold">$5.99</span>
+                </div>
+                <p class="mb-3">Spinach, banana, avocado, and almond milk</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQeG0JeeYAwXs8ZDxa3q8KfaH4L7-Is87491YQohghttT2XTuovt9hTcz5Za8lNfNjdfAIzJhy2lJUQ5snUz37f9rGT2HD60K-2w-skVfeqRg6POno"
+                class="card-img-top" alt="Protein Punch" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Protein Punch</h5>
+                  <span class="text-primary fw-bold">$6.49</span>
+                </div>
+                <p class="mb-3">Whey protein, berries, oats, and honey</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-mVMThi64DsTMzQHypFCscpYW2mSDFyz2dUfCvkmxPQAXOwOAbo0Yu3FRoBkr"
+                class="card-img-top" alt="Choco-Berry Blast" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Choco-Berry Blast</h5>
+                  <span class="text-primary fw-bold">$5.99</span>
+                </div>
+                <p class="mb-3">Chocolate, mixed berries, and Greek yogurt</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Protein Shakes -->
+      <div class="menu-category d-none" data-category="protein-shakes">
+        <div class="text-center mb-4">
+          <h3 class="fw-bold">Protein Shakes</h3>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRnn5vilR3saUxzM4vN4s_6hdBjte7yxO0SAMyNKMKopD_ehpxHPylAnmHeMStzEGbvf8Pg4sF8gM2ESSxC6dSlpzC3SNWwxbglv_e36jaORAtB-as"
+                class="card-img-top" alt="Vanilla Whey" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Vanilla Whey</h5>
+                  <span class="text-primary fw-bold">$6.99</span>
+                </div>
+                <p class="mb-3">Premium whey with banana and almond milk</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQby2gY3j2PQxnNsD0p0WZ1qd-WhA0mgQ9iAD79nzMmcHIyuc6yby_R42X1tOzPr9M5HtHf3Le-gA-YdvcXcislowswpg1dRK3yNLrLeO6v0D70RhE"
+                class="card-img-top" alt="Chocolate Casein" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Chocolate Casein</h5>
+                  <span class="text-primary fw-bold">$7.29</span>
+                </div>
+                <p class="mb-3">Slow-digesting protein with cacao</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTJeH4ub_g2nwIVglCkd2Ymz8lDYPQ0m89ivzxXlfwmvTg4dL0OIrMOeCQrZWITPZ0RvI8-I-2Jn-TLIgPbbL_gCLeDuE6NlAC5nGgYBpoY-G6-j1Y"
+                class="card-img-top" alt="Plant Power" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Plant Power</h5>
+                  <span class="text-primary fw-bold">$6.79</span>
+                </div>
+                <p class="mb-3">Vegan protein with berries and oats</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuZ7eHf1BsZr9sBCWpo7FaTNRJQjQAeOh4iGFovc0RaO3C079RbVWgUjxPCJxO"
+                class="card-img-top" alt="Banana Split Shake" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Banana Split Shake</h5>
+                  <span class="text-primary fw-bold">$7.49</span>
+                </div>
+                <p class="mb-3">
+                  Banana, peanut butter, chocolate, and vanilla
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRrYyyBkie8VRvwVdRlZ0NA78vyqie_8SrG91MS7m09dbg21IdxltCeMRQm9iRFRPKy-hJ4ta6iOxhmZRmPWfxn8ehbuwgFVLGLRxXFBCseWIJ_Y1g"
+                class="card-img-top" alt="Coffee Protein" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Coffee Protein</h5>
+                  <span class="text-primary fw-bold">$6.99</span>
+                </div>
+                <p class="mb-3">Cold brew coffee with whey and caramel</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCEsGtBbAcXjJCztmb93rfcQADD6i3B2OtHpF0QNjW9ORTv8Ilywux3saJpJjv"
+                class="card-img-top" alt="Salted Caramel Crunch" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Salted Caramel Crunch</h5>
+                  <span class="text-primary fw-bold">$7.79</span>
+                </div>
+                <p class="mb-3">
+                  Caramel, sea salt, peanuts, and vanilla protein
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Winter Menu -->
+      <div class="menu-category d-none" data-category="winter-menu">
+        <div class="text-center mb-4">
+          <h3 class="fw-bold">Winter Menu</h3>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQnIwgGuZmdVN-EyTTCndE1Bm72nMLSNl1HVb7QDis2uXKqFsorRRngSvIfE6GHb8IZZnXN8nSMKiCu0OQYoi68lc-ClHK1npX5r-FZIccWZd9T5_I"
+                class="card-img-top" alt="Spiced Apple Cider" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Spiced Apple Cider</h5>
+                  <span class="text-primary fw-bold">$5.99</span>
+                </div>
+                <p class="mb-3">Warm apple cider with cinnamon and clove</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQGDl9kE15II6kUI7Q6CKY1PsHvJwb2aezqDmr6IK0HUuWSPuIRSXIu1TbR0bhrQS3YWie_LudVfee80EGQcqjDC-ROl49dQ5uJY3ccIIgjRsPV4Mc"
+                class="card-img-top" alt="Ginger Lemon Warmth" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Ginger Lemon Warmth</h5>
+                  <span class="text-primary fw-bold">$5.49</span>
+                </div>
+                <p class="mb-3">Soothing hot drink with fresh ginger</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTJ-BL98974ZUvRsVHi20XuVNgTbCmG4hHCU-iBKN9t6wJ8HKCJbiTMBU42Gx80ULwZeM7fsdCCXlhIE_vQO0hSnl3RwjayKyzR3r3zFOSXsl0qocc"
+                class="card-img-top" alt="Hot Chocolate Delight" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Hot Chocolate Delight</h5>
+                  <span class="text-primary fw-bold">$6.49</span>
+                </div>
+                <p class="mb-3">Rich, creamy, and topped with marshmallows</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTYnKV7pPBmLvf4t3o1K5CwJo_DjtSpRJFD5v7eJ93cd0WeP-dWHTpCjKsD8dGaGLsuFfz0L50olKyI3rurCk-ObhSA04jwh2htIa78lYUaWFSUsEc"
+                class="card-img-top" alt="Mulled Wine Juice" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Mulled Wine Juice</h5>
+                  <span class="text-primary fw-bold">$5.79</span>
+                </div>
+                <p class="mb-3">
+                  Non-alcoholic mulled grape juice with spices and splash of
+                  lemon
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRStlYCEYD8mQ0R6HCk9SgB3bIDdxFtFEObsY0Qqehw7eVMOzhBVsr8eioEY22jdez2S_juQcmmpuc8vFSuX_tHzRjJXDucAQeQhcGWZuvNpCNILx4"
+                class="card-img-top" alt="Peppermint Hot Chocolate" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Peppermint Hot Chocolate</h5>
+                  <span class="text-primary fw-bold">$6.29</span>
+                </div>
+                <p class="mb-3">
+                  Chocolate with peppermint swirl and whipped cream
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSGdQjKQrhrkCPfXgArjO9FSQyGb-N3c4Ig5lT_N52xTzFWOWmudaTIWrldJt3SWOal-U_TisPul4rE8ci6hhuNO4A7srgK23SgPAXAfdZvnIoJ34s"
+                class="card-img-top" alt="Cinnamon Orange Zest" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Cinnamon Orange Zest</h5>
+                  <span class="text-primary fw-bold">$5.49</span>
+                </div>
+                <p class="mb-3">
+                  Fresh orange juice with cinnamon stick and zest
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chocolate Juices -->
+      <div class="menu-category d-none" data-category="chocolate-juices">
+        <div class="text-center mb-4">
+          <h3 class="fw-bold">Chocolate Juices</h3>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRr1d-Uzs2X5Clfp4HKC63FkGQivCrxRHpRqcYgWaia79MD3dA9iqk73883fQGqwzlnuFzG8H36o4HlsRDCbQfudkilwgPGPlqnsxLI6__xsHB_Al4"
+                class="card-img-top" alt="Dark Chocolate Mocha" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Dark Chocolate Mocha</h5>
+                  <span class="text-primary fw-bold">$6.79</span>
+                </div>
+                <p class="mb-3">Cold brew coffee with dark cacao</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRE6Y6adYewoZbzVacl9-hGomZtTBfjiRp9NqubGFvhCdUU7wVS1WdizIeuZNCUzWyqi41Lm1WacAI0F2H5SsiZZj9vaY74GCuZVLatSTXydFjBNzo"
+                class="card-img-top" alt="White Chocolate Vanilla" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">White Chocolate Vanilla</h5>
+                  <span class="text-primary fw-bold">$6.29</span>
+                </div>
+                <p class="mb-3">Creamy white chocolate with vanilla bean</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQyvNuuBFNmWFPqNce9lgiQ7DEJ4kwvjDAIkM2w7VVUwZuHkZ8SKa1AjXbmchd6zn7Wa0tWZlgPrbA5eQFYPtRQ07-EYqgZwVDVOAUNFJ7Qz3GnsF4"
+                class="card-img-top" alt="Choco-Banana Blend" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Choco-Banana Blend</h5>
+                  <span class="text-primary fw-bold">$5.99</span>
+                </div>
+                <p class="mb-3">Chocolate and banana smoothie perfection</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTytyUMuUUUi1Cc_XKUeYAmYb3NyCNo-RDd4UoEd-To-RJgPFR_FnZjYCkLrzgUPkWoIMrpbG3Os3ex6m4rVsope00bqSMrQkcHOAFmtDDhzXzATEE"
+                class="card-img-top" alt="Triple Chocolate Shake" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Triple Chocolate Shake</h5>
+                  <span class="text-primary fw-bold">$7.49</span>
+                </div>
+                <p class="mb-3">
+                  Dark chocolate, milk chocolate, and white chocolate blend
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRtvTGqQ0eiOi_Ftj0NfxE4zYO8zY0eSm6SUOhzW1V6NrKjYcF5M3jGhXZzmoGm3lCen1CWjOpfbGtTtz7U9wsA5NsmanISCAQ6RMgQB_xHy-OOY_Q"
+                class="card-img-top" alt="Mint Chocolate Chip" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Mint Chocolate Chip</h5>
+                  <span class="text-primary fw-bold">$6.99</span>
+                </div>
+                <p class="mb-3">
+                  Chocolate with mint extract and chocolate chips
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQAtye-kuBPyREhtjDWIGCDhfPTYBUgURQ0IeFo8fpTYp9bH829Rk4XLPUdexzTxcyRT3_tvYLWfijbt39g2VarV3JedKZHkO6WAqx3MCNieJt34L0"
+                class="card-img-top" alt="Chocolate Peanut Butter" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Chocolate Peanut Butter</h5>
+                  <span class="text-primary fw-bold">$6.79</span>
+                </div>
+                <p class="mb-3">
+                  Rich chocolate with creamy peanut butter swirl
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mock Tails -->
+      <div class="menu-category d-none" data-category="mock-tails">
+        <div class="text-center mb-4">
+          <h3 class="fw-bold">Mock Tails</h3>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRnc17xW8s_67s7Ej8ZTHeV-GNqduLa0i_lKvHRgWFCWMUxcahyqyysbdQSe0rJYJGo5cfRwEDGSkCqRg0p5bCq01CCJqhhP7aa4mCMMz5Xq9CIGQY"
+                class="card-img-top" alt="Virgin Mojito" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Virgin Mojito</h5>
+                  <span class="text-primary fw-bold">$5.49</span>
+                </div>
+                <p class="mb-3">Mint, lime, soda, and crushed ice</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRa9TsS6f_CNO5JMM9Bgot8b0D_U2NgkXIZsTy0WQPtu2qLhrefPiXL8xwZXBC5U3DbuZ6mgngw4sUgfJJlVUJJitg2wklxaIjhJ1yTM8YjsnHOJBI"
+                class="card-img-top" alt="Strawberry Daiquiri" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Strawberry Daiquiri</h5>
+                  <span class="text-primary fw-bold">$5.99</span>
+                </div>
+                <p class="mb-3">Frozen strawberries with lime and agave</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSf5lU1qwJupz4nrysjmE8aedFzXDVMAYUvrFwKvgJPMj5fc5aX4HpdXtttxRGsNr6i460z3-GA5ZxuRV6CyvE04HoK-pG86CEKKxGxxGr7ETGznIE"
+                class="card-img-top" alt="Blue Lagoon" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Blue Lagoon</h5>
+                  <span class="text-primary fw-bold">$6.29</span>
+                </div>
+                <p class="mb-3">Blue curaçao, lemon, and soda</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTEuS5fxF0XYZFwc5b0Iq-TNKcVjGh6vhSrpi9TBVSLhd0CEMl_SNIaPs7F3MltwKvyUSZ8nigC5QrH6uowj4dVl4saGG2Ps3I90kAM4MkAM2Pp7KI"
+                class="card-img-top" alt="Pina Colada" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Pina Colada</h5>
+                  <span class="text-primary fw-bold">$5.79</span>
+                </div>
+                <p class="mb-3">Pineapple, coconut cream, and lime</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTsT9FHFTil1PC0HDRMQno3tY294iUfYq4Z0dQ-Vqp1TY-tFRXn-akCcqSmwqlGNbYHmNRQvYXkMm7HQMgw1t3dMOqszhL6QLVBNs_9DxLQQihfNXc"
+                class="card-img-top" alt="Mango Tango" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Mango Tango</h5>
+                  <span class="text-primary fw-bold">$5.99</span>
+                </div>
+                <p class="mb-3">Mango, passionfruit, and sparkling water</p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcR34Hk807kxk9Tl82Ly6xRM2IBy_3jiuGA3qoiac6Yjymd6F3VN2xTDQulFoa_aRygw3h6w4aCgBD855ZPtaxX7Q8ihNi-6S4O_E60rLeQC2i8AFEA"
+                class="card-img-top" alt="Berry Fizz" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h5 class="mb-0">Berry Fizz</h5>
+                  <span class="text-primary fw-bold">$5.49</span>
+                </div>
+                <p class="mb-3">
+                  Mixed berries with sparkling water and mint
+                </p>
+                <button class="btn btn-primary w-100 py-1 order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Order Confirmation Popup -->
+  <div id="orderPopup" class="popup-modal">
+    <div class="popup-content">
+      <span class="close-btn order-close">&times;</span>
+      <div class="text-center">
+        <i class="fas fa-check-circle text-success fs-1 mb-3"></i>
+        <h4>Order Confirmed!</h4>
+        <p>Your order is placed.<br />We'll prepare it fresh just for you!</p>
+        <button class="btn btn-primary mt-3 order-close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-top pt-5 pb-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 mb-4 mb-md-0">
+          <h5 class="text-primary">Shrek Juices</h5>
+          <p class="mt-3">
+            Fresh, healthy, and delicious juices made with love and the finest
+            ingredients.
+          </p>
+        </div>
+        <div class="col-md-3 mb-4 mb-md-0">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled mt-3">
+            <li>
+              <a href="product&menu.html" class="text-decoration-none text-dark">Menu</a>
+            </li>
+            <li>
+              <a href="store-locations.html" class="text-decoration-none text-dark">Store Location</a>
+            </li>
+            <li>
+              <a href="franchise.html" class="text-decoration-none text-dark">Franchising</a>
+            </li>
+            <li>
+              <a href="catering.html" class="text-decoration-none text-dark">Catering</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4 mb-md-0">
+          <h6>Contact Us</h6>
+          <ul class="list-unstyled mt-3">
+            <li class="mb-2">
+              <i class="fas fa-phone text-primary me-2"></i>
+              <a href="tel:+923000000000" class="text-decoration-none text-dark">+92 300 0000000</a>
+            </li>
+            <li class="mb-2">
+              <i class="fas fa-envelope text-primary me-2"></i>
+              <a href="https://workspace.google.com/intl/en-US/gmail"
+                class="text-decoration-none text-dark">info@shrekjuices.com</a>
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt text-primary me-2"></i>
+              <a href="store-locations.html" class="text-dark text-decoration-none">Shrek Juices, 13 Fresh Street, New York City, NY 13</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h6>Follow Us</h6>
+          <div class="mt-3 d-flex gap-3">
+            <a href="https://www.facebook.com/index.php/" class="text-dark"><i class="fab fa-facebook-f fa-lg"></i></a>
+            <a href="https://www.instagram.com/" class="text-dark"><i class="fab fa-instagram fa-lg"></i></a>
+            <a href="https://twitter.com/" class="text-dark"><i class="fab fa-twitter fa-lg"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/public/script.js"></script>
+</body>
+
+</html>
